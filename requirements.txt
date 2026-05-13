@@ -1,0 +1,7 @@
+beautifulsoup4
+pandas
+openpyxl
+selenium
+webdriver-manager
+requests
+tqdm

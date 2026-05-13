@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ambiente virtual
+.venv/
+venv/
+env/
+
+# Configurações locais
+.env
+*.log
+
+# Sistema operacional
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+
+# Drivers locais do Selenium
+msedgedriver.exe
+chromedriver.exe
+geckodriver.exe
+
+# Planilhas geradas
+Planilhas/
+*.xlsx
+
+# Permitir apenas exemplos
+!data/exemplos/*.xlsx
+
+# Temporários
+tmp/
+temp/
+
+# Planilhas geradas
+Planilhas/
+data/saidas/
+*.xlsx
+
+# Permitir apenas exemplos
+!data/exemplos/*.xlsx
